@@ -20,3 +20,5 @@ here are my crypto addresses:
   `E4Eip8JK7bSrHv2fSExtPHVJurVvu6PfwbJUXxgYiGc4`
 
 </details>
+
+<sub>btw yes, i maybe can use ai in my project since IM HELLA LAZY sometimes, blame me or whatever u gonna do, but idc abt that so keep cryin if ya mad abt ai</sub>
